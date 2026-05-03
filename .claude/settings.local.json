@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python judge_simulator.py)",
+      "Bash(export BOT_URL=http://localhost:8080)",
+      "Bash(python generate_submission.py)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('bot.py'\\).read\\(\\)\\)\")",
+      "Bash(python3:*)",
+      "Bash(netstat -tlnp)",
+      "Bash(python:*)",
+      "Bash(netstat -ano)",
+      "Bash(tasklist)",
+      "Bash(curl:*)",
+      "Bash(./judge_simulator.py)",
+      "Bash(kill -9 9488)",
+      "Bash(python bot.py)",
+      "Bash(awk '{print $2}')",
+      "Bash(xargs kill:*)"
+    ]
+  }
+}
